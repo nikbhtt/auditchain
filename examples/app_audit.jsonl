@@ -1,0 +1,63 @@
+{"event_id": "evt-0001", "ts": "2026-09-02T04:00:00Z", "actor": "rohan", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.0.20"}}
+{"event_id": "evt-0002", "ts": "2026-09-03T16:00:00Z", "actor": "dev-intern", "action": "login", "resource": "auth", "outcome": "failure", "payload": {"ip": "10.0.0.234"}}
+{"event_id": "evt-0003", "ts": "2026-09-04T18:00:00Z", "actor": "rohan", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.1.113"}}
+{"event_id": "evt-0004", "ts": "2026-09-05T17:00:00Z", "actor": "asha", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.1.143", "rows": 3577}}
+{"event_id": "evt-0005", "ts": "2026-09-06T04:00:00Z", "actor": "dev-intern", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.9.244"}}
+{"event_id": "evt-0006", "ts": "2026-09-06T15:00:00Z", "actor": "dev-intern", "action": "role_change", "resource": "users/meera", "outcome": "denied", "payload": {"ip": "10.0.6.14"}}
+{"event_id": "evt-0007", "ts": "2026-09-07T08:00:00Z", "actor": "asha", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.2.76"}}
+{"event_id": "evt-0008", "ts": "2026-09-08T07:00:00Z", "actor": "rohan", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.1.148"}}
+{"event_id": "evt-0009", "ts": "2026-09-09T02:00:00Z", "actor": "dev-intern", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.1.150", "rows": 4779}}
+{"event_id": "evt-0010", "ts": "2026-09-10T08:00:00Z", "actor": "rohan", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.1.142"}}
+{"event_id": "evt-0011", "ts": "2026-09-11T16:00:00Z", "actor": "asha", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.0.160"}}
+{"event_id": "evt-0012", "ts": "2026-09-12T08:00:00Z", "actor": "svc-billing", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.6.200"}}
+{"event_id": "evt-0013", "ts": "2026-09-13T04:00:00Z", "actor": "svc-billing", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.7.94"}}
+{"event_id": "evt-0014", "ts": "2026-09-13T23:00:00Z", "actor": "rohan", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.3.22", "rows": 4805}}
+{"event_id": "evt-0015", "ts": "2026-09-14T18:00:00Z", "actor": "dev-intern", "action": "delete", "resource": "invoices/77", "outcome": "denied", "payload": {"ip": "10.0.5.188"}}
+{"event_id": "evt-0016", "ts": "2026-09-15T18:00:00Z", "actor": "meera", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.1.32"}}
+{"event_id": "evt-0017", "ts": "2026-09-16T20:00:00Z", "actor": "svc-billing", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.5.40", "rows": 4105}}
+{"event_id": "evt-0018", "ts": "2026-09-17T19:00:00Z", "actor": "asha", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.8.148"}}
+{"event_id": "evt-0019", "ts": "2026-09-19T06:00:00Z", "actor": "meera", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.5.154"}}
+{"event_id": "evt-0020", "ts": "2026-09-20T07:00:00Z", "actor": "dev-intern", "action": "delete", "resource": "invoices/77", "outcome": "denied", "payload": {"ip": "10.0.1.217"}}
+{"event_id": "evt-0019", "ts": "2026-09-20T10:00:00Z", "actor": "asha", "action": "login"}
+{"event_id": "evt-0021", "ts": "2026-09-20T19:00:00Z", "actor": "meera", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.1.17"}}
+{"event_id": "evt-0022", "ts": "2026-09-22T04:00:00Z", "actor": "meera", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.7.74"}}
+{"event_id": "evt-0023", "ts": "2026-09-23T12:00:00Z", "actor": "svc-billing", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.0.242"}}
+{"event_id": "evt-0024", "ts": "2026-09-24T12:00:00Z", "actor": "meera", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.9.31", "rows": 4144}}
+{"event_id": "evt-0025", "ts": "2026-09-24T23:00:00Z", "actor": "rohan", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.2.191"}}
+{"event_id": "evt-0026", "ts": "2026-09-25T16:00:00Z", "actor": "svc-billing", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.7.22"}}
+{"event_id": "evt-0027", "ts": "2026-09-26T07:00:00Z", "actor": "svc-billing", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.8.73"}}
+{"event_id": "evt-0028", "ts": "2026-09-27T21:00:00Z", "actor": "rohan", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.8.73"}}
+{"event_id": "evt-0029", "ts": "2026-09-29T05:00:00Z", "actor": "svc-billing", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.6.247"}}
+{"event_id": "evt-0030", "ts": "2026-09-29T22:00:00Z", "actor": "rohan", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.2.40"}}
+{"event_id": "evt-0031", "ts": "2026-09-30T15:00:00Z", "actor": "rohan", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.7.214"}}
+{"event_id": "evt-0032", "ts": "2026-10-01T19:00:00Z", "actor": "rohan", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.4.3"}}
+{"event_id": "evt-0033", "ts": "2026-10-02T09:00:00Z", "actor": "svc-billing", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.5.158"}}
+{"event_id": "evt-0034", "ts": "2026-10-03T13:00:00Z", "actor": "meera", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.8.245", "rows": 542}}
+{"event_id": "evt-bad", "actor": "x"}
+{"event_id": "evt-0035", "ts": "2026-10-04T13:00:00Z", "actor": "dev-intern", "action": "delete", "resource": "invoices/77", "outcome": "denied", "payload": {"ip": "10.0.6.104"}}
+{"event_id": "evt-0036", "ts": "2026-10-05T11:00:00Z", "actor": "asha", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.6.17"}}
+{"event_id": "evt-0037", "ts": "2026-10-06T03:00:00Z", "actor": "asha", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.7.43", "rows": 1000}}
+{"event_id": "evt-0038", "ts": "2026-10-06T23:00:00Z", "actor": "dev-intern", "action": "login", "resource": "auth", "outcome": "failure", "payload": {"ip": "10.0.9.40"}}
+{"event_id": "evt-0039", "ts": "2026-10-08T02:00:00Z", "actor": "asha", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.9.8"}}
+{"event_id": "evt-0040", "ts": "2026-10-08T14:00:00Z", "actor": "rohan", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.6.40"}}
+{"event_id": "evt-0041", "ts": "2026-10-09T20:00:00Z", "actor": "meera", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.9.95"}}
+{"event_id": "evt-0042", "ts": "2026-10-10T21:00:00Z", "actor": "asha", "action": "login", "resource": "auth", "outcome": "success", "payload": {"ip": "10.0.7.121"}}
+{"event_id": "evt-0043", "ts": "2026-10-11T22:00:00Z", "actor": "svc-billing", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.1.38"}}
+{"event_id": "evt-0044", "ts": "2026-10-12T11:00:00Z", "actor": "meera", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.7.214"}}
+{"event_id": "evt-0045", "ts": "2026-10-13T19:00:00Z", "actor": "rohan", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.0.54"}}
+{"event_id": "evt-0046", "ts": "2026-10-15T11:00:00Z", "actor": "dev-intern", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.2.178"}}
+not json at all
+{"event_id": "evt-0047", "ts": "2026-10-16T14:00:00Z", "actor": "asha", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.4.166"}}
+{"event_id": "evt-0048", "ts": "2026-10-18T03:00:00Z", "actor": "asha", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.8.95"}}
+{"event_id": "evt-0049", "ts": "2026-10-19T18:00:00Z", "actor": "rohan", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.3.138"}}
+{"event_id": "evt-0050", "ts": "2026-10-20T21:00:00Z", "actor": "dev-intern", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.3.158"}}
+{"event_id": "evt-0051", "ts": "2026-10-22T08:00:00Z", "actor": "rohan", "action": "export", "resource": "reports/sales", "outcome": "success", "payload": {"ip": "10.0.6.191", "rows": 1957}}
+{"event_id": "evt-0052", "ts": "2026-10-23T00:00:00Z", "actor": "dev-intern", "action": "delete", "resource": "invoices/77", "outcome": "denied", "payload": {"ip": "10.0.5.189"}}
+{"event_id": "evt-0053", "ts": "2026-10-23T10:00:00Z", "actor": "asha", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.7.68"}}
+{"event_id": "evt-0054", "ts": "2026-10-24T02:00:00Z", "actor": "dev-intern", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.7.208"}}
+{"event_id": "evt-0055", "ts": "2026-10-25T17:00:00Z", "actor": "meera", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.1.58"}}
+{"event_id": "evt-0056", "ts": "2026-10-26T06:00:00Z", "actor": "rohan", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.3.88"}}
+{"event_id": "evt-0057", "ts": "2026-10-26T22:00:00Z", "actor": "svc-billing", "action": "role_change", "resource": "users/meera", "outcome": "success", "payload": {"ip": "10.0.9.217"}}
+{"event_id": "evt-0058", "ts": "2026-10-27T08:00:00Z", "actor": "svc-billing", "action": "update", "resource": "customers/1042", "outcome": "success", "payload": {"ip": "10.0.1.215"}}
+{"event_id": "evt-0059", "ts": "2026-10-28T15:00:00Z", "actor": "asha", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.3.124"}}
+{"event_id": "evt-0060", "ts": "2026-10-30T05:00:00Z", "actor": "rohan", "action": "delete", "resource": "invoices/77", "outcome": "success", "payload": {"ip": "10.0.5.24"}}

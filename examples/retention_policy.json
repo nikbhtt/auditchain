@@ -1,0 +1,5 @@
+{
+  "redact_payload_after_days": {"login": 30, "export": 60, "*": 365},
+  "delete_after_days": 90,
+  "legal_hold": {"actors": [], "resources": ["customers/1042"]}
+}
