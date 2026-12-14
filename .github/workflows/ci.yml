@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Unit tests
+        run: pytest -q
+      - name: End-to-end demo with tamper check
+        run: |
+          auditchain --db demo.duckdb ingest examples/app_audit.jsonl
+          HEAD=$(auditchain --db demo.duckdb head | python -c "import sys, json; print(json.load(sys.stdin)['hash'])")
+          auditchain --db demo.duckdb verify --expect-head "$HEAD"
+          auditchain --db demo.duckdb retain --policy examples/retention_policy.json --now 2026-12-14T00:00:00Z
+          auditchain --db demo.duckdb verify
+          auditchain --db demo.duckdb report
+          python -c "import duckdb; c = duckdb.connect('demo.duckdb'); c.execute(\"UPDATE events SET actor = 'someone-else' WHERE seq = 30\"); c.close()"
+          if auditchain --db demo.duckdb verify; then echo "tampering was not detected"; exit 1; fi
